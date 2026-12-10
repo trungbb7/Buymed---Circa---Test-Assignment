@@ -1,0 +1,108 @@
+[
+  {
+    "id": "TC01_BOUNDARY_NO_DISCOUNT",
+    "automatic_discount": 0,
+    "voucher_discount": 0,
+    "shipping": 30000,
+    "total": 490000
+  },
+  {
+    "id": "TC02_BOUNDARY_MIN_DISCOUNT",
+    "automatic_discount": 50600,
+    "voucher_discount": 0,
+    "shipping": 30000,
+    "total": 439401
+  },
+  {
+    "id": "TC03_FLOOR_ROUNDING",
+    "automatic_discount": 55000,
+    "voucher_discount": 0,
+    "shipping": 25000,
+    "total": 470005
+  },
+  {
+    "id": "TC04_BEFORE_MAX_CAP",
+    "automatic_discount": 79999,
+    "voucher_discount": 0,
+    "shipping": 35000,
+    "total": 682273
+  },
+  {
+    "id": "TC05_EXACT_MAX_CAP",
+    "automatic_discount": 80000,
+    "voucher_discount": 0,
+    "shipping": 35000,
+    "total": 682273
+  },
+  {
+    "id": "TC06_ABOVE_MAX_CAP",
+    "automatic_discount": 80000,
+    "voucher_discount": 0,
+    "shipping": 40000,
+    "total": 810000
+  },
+  {
+    "id": "TC07_BEFORE_FREE_SHIP",
+    "automatic_discount": 80000,
+    "voucher_discount": 0,
+    "shipping": 30000,
+    "total": 939999
+  },
+  {
+    "id": "TC08_EXACT_FREE_SHIP",
+    "automatic_discount": 80000,
+    "voucher_discount": 0,
+    "shipping": 0,
+    "total": 910000
+  },
+  {
+    "id": "TC09_MAX_LIMIT_AND_EXTRA_FIELD",
+    "automatic_discount": 80000,
+    "voucher_discount": 0,
+    "shipping": 0,
+    "total": 999920000
+  },
+  {
+    "id": "TC10_ZERO_SHIPPING",
+    "automatic_discount": 66000,
+    "voucher_discount": 0,
+    "shipping": 0,
+    "total": 534000
+  },
+  {
+    "id": "TC11_INVALID_NEGATIVE_SUBTOTAL",
+    "error": "INVALID_INPUT"
+  },
+  {
+    "id": "TC12_INVALID_NEGATIVE_SHIPPING",
+    "error": "INVALID_INPUT"
+  },
+  {
+    "id": "TC13_INVALID_OVER_MAX",
+    "error": "INVALID_INPUT"
+  },
+  {
+    "id": "TC14_INVALID_FLOAT",
+    "error": "INVALID_INPUT"
+  },
+  {
+    "id": "TC15_INVALID_BOOL_SUBTOTAL",
+    "error": "INVALID_INPUT"
+  },
+  {
+    "id": "TC16_INVALID_BOOL_SHIPPING",
+    "error": "INVALID_INPUT"
+  },
+  {
+    "id": "TC17_INVALID_STRING",
+    "error": "INVALID_INPUT"
+  },
+  {
+    "id": "TC18_INVALID_NULL",
+    "error": "INVALID_INPUT"
+  },
+  {
+    "id": "TC19_INVALID_MISSING_FIELD",
+    "error": "INVALID_INPUT"
+  }
+]

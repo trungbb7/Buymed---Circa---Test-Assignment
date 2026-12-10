@@ -1,0 +1,98 @@
+[
+  {
+    "id": "TC01_BOUNDARY_NO_DISCOUNT",
+    "subtotal": 460000,
+    "shipping": 30000
+  },
+  {
+    "id": "TC02_BOUNDARY_MIN_DISCOUNT",
+    "subtotal": 460001,
+    "shipping": 30000
+  },
+  {
+    "id": "TC03_FLOOR_ROUNDING",
+    "subtotal": 500005,
+    "shipping": 25000
+  },
+  {
+    "id": "TC04_BEFORE_MAX_CAP",
+    "subtotal": 727272,
+    "shipping": 35000
+  },
+  {
+    "id": "TC05_EXACT_MAX_CAP",
+    "subtotal": 727273,
+    "shipping": 35000
+  },
+  {
+    "id": "TC06_ABOVE_MAX_CAP",
+    "subtotal": 850000,
+    "shipping": 40000
+  },
+  {
+    "id": "TC07_BEFORE_FREE_SHIP",
+    "subtotal": 989999,
+    "shipping": 30000
+  },
+  {
+    "id": "TC08_EXACT_FREE_SHIP",
+    "subtotal": 990000,
+    "shipping": 30000
+  },
+  {
+    "id": "TC09_MAX_LIMIT_AND_EXTRA_FIELD",
+    "subtotal": 1000000000,
+    "shipping": 1000000000,
+    "voucher": "SALE50",
+    "note": "extra_field_ignored"
+  },
+  {
+    "id": "TC10_ZERO_SHIPPING",
+    "subtotal": 600000,
+    "shipping": 0
+  },
+  {
+    "id": "TC11_INVALID_NEGATIVE_SUBTOTAL",
+    "subtotal": -1,
+    "shipping": 30000
+  },
+  {
+    "id": "TC12_INVALID_NEGATIVE_SHIPPING",
+    "subtotal": 500000,
+    "shipping": -100
+  },
+  {
+    "id": "TC13_INVALID_OVER_MAX",
+    "subtotal": 1000000001,
+    "shipping": 30000
+  },
+  {
+    "id": "TC14_INVALID_FLOAT",
+    "subtotal": 500000.0,
+    "shipping": 30000
+  },
+  {
+    "id": "TC15_INVALID_BOOL_SUBTOTAL",
+    "subtotal": true,
+    "shipping": 30000
+  },
+  {
+    "id": "TC16_INVALID_BOOL_SHIPPING",
+    "subtotal": 500000,
+    "shipping": false
+  },
+  {
+    "id": "TC17_INVALID_STRING",
+    "subtotal": "500000",
+    "shipping": 30000
+  },
+  {
+    "id": "TC18_INVALID_NULL",
+    "subtotal": 500000,
+    "shipping": null
+  },
+  {
+    "id": "TC19_INVALID_MISSING_FIELD",
+    "subtotal": 500000
+  }
+]

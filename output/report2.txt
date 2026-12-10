@@ -1,0 +1,6 @@
+Số dòng sau khi xử lý: 20
+Tổng doanh thu: 10,018,900 VND.
+Khách hàng có doanh thu cao nhất: C02 với 2,480,000 VND
+
+Trong báo cáo nháp, phần tính doanh thu sai vì chỉ cộng trực triếp cột amount mà không quy đổi tiền tệ về đơn vị chung, không loại trừ các dòng bị trùng, status không hợp lệ, lỗi dữ liệu amount.
+Với kết luận của bản nháp, khách hàng có doanh thu cao nhất là khách hàng có lợi nhuận cao nhất là chưa đúng, vì doanh thu cao chưa chắc lợi nhuận lớn. Phải cần thêm dữ liệu về lợi nhuận và phân bổ ngân sách (giá vốn hàng bán, chi phí vận chuyển/vận hành, chi phí hoàn/hủy, chi phí khuyến mãi, biên lợi nhuận theo sản phẩm/khách hàng).
